@@ -1,6 +1,6 @@
 ## Overview
 
-The app store is a way for users to showcase their applications/solutions regardless of the platform. The goal of this app is to provide details of the application and screen shots for users to view, as well as guides for installing and reusing them.
+The app store is a way for users to showcase their applications/solutions regardless of the platform. The goal of this app is to provide details of the application and screen shots for users to view, as well as guides for installing and reusing them. Additionally, the application will have the ability to take user requests for new applications to be developed. This is a way for non-developers/power-users to submit ideas for consideration.
 
 ## User Types
 
@@ -16,13 +16,35 @@ Admins/Managers will be able to add items directly to the application. They are 
 
 ### User
 
-Users will be able to submit a request for their application to be showcased by the application. Once approved, they will be able to manage their list item.
+Users will be able to submit their application to be showcased by the application. Once approved, they will be able to manage their list item. Additionally, the user will have the ability to submit a request for an application to be built.
 
-## New Request
+## New Request (All Users)
 
-This section will go over adding an item to the application as both the user and admin/manager.
+This section will go over adding both an application and a request for an application to be created.
 
 ### Add a Request (All Users)
+
+![Add a Request](images/add-request.png)
+
+A request must be approved before the development team is able to create it. To add a request, click on the `Add Request` button.
+
+#### New Request Form
+
+![New Request Form](images/add-request-form.png)
+
+Fill out the new request form and click on `Create` to submit the request for approval. The description must provide enough detail for the application to be considered for creation.
+
+#### View Requests
+
+![View Requests](images/view-requests.png)
+
+To view any app requests, click on the `View Requests` button. This will show all requests made by the user w/ its current status.
+
+![View User Requests](images/view-user-requests.png)
+
+## New Application (All Users)
+
+
 
 ### Approving/Rejecting a Request
 
