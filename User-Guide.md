@@ -1,6 +1,6 @@
 ## Overview
 
-The app store is a way for users to showcase their applications/solutions regardless of the platform. The goal of this app is to provide details of the application and screen shots for users to view, as well as guides for installing and reusing them. Additionally, the application will have the ability to take user requests for new applications to be developed. This is a way for non-developers/power-users to submit ideas for consideration.
+The solution center app is a way for users to showcase their applications/solutions regardless of the platform. The goal of this app is to provide details of the application and screen shots for users to view, as well as guides for installing and reusing them. Additionally, the application will have the ability to take user requests for new applications to be developed. This is a way for non-developers/power-users to submit ideas for consideration.
 
 ## User Types
 
@@ -8,21 +8,21 @@ Based on the user type, you will be able to take different actions against the a
 
 ### Admin/Manager
 
-Admins/Managers will be able to add items directly to the application. They are responsible for reviewing requests and approving/rejecting them. Applications submitted must follow the client's governance for sharing applications. A recommended list of requirements for app requests are:
+Admins/Managers will be shown a `Settings` menu to help access the backend lists. They are responsible for reviewing requests and ensuring they meet their governance. Applications submitted must contain the appropriate information in order to follow the client's governance for sharing applications. A recommended list of requirements for app requests are:
 
 * Must have details clearly defining what the app purpose is
 * Must have screen shots (if applicable)
-* Must have an install guide that is clear for users to follow
+* Must have an install/configuration guide that is clear for users to follow
 
 ### User
 
-Users will be able to submit their application to be showcased by the application. Once approved, they will be able to manage their list item. Additionally, the user will have the ability to submit a request for an application to be built.
+Users will be able to submit their application to be showcased by the application. Additionally, non-technical users will have the ability to submit a request for an application to be built.
 
-## New Request (All Users)
+## New Request
 
-This section will go over adding both an application and a request for an application to be created.
+This section will go over adding a request for an application to be created.
 
-### Add a Request (All Users)
+### Add a Request
 
 ![Add a Request](images/add-request.png)
 
@@ -42,14 +42,46 @@ To view any app requests, click on the `View Requests` button. This will show al
 
 ![View User Requests](images/view-user-requests.png)
 
-## New Application (All Users)
+#### Approving/Rejecting Requests
 
+TBD - This is still in development
 
+## New Application
 
-### Approving/Rejecting a Request
+This section will go over adding an application to the solution center.
 
-### Add an Item (Admin Only)
+### Add a New Application
+
+![Add New Application](images/add.png)
+
+To add a new application, click on the `Add` button.
+
+#### Add New Application Form
+
+![Add New Application Form](images/add-new-form.png)
+
+Fill out the required fields and click on `Create` to submit the application for approval.
+
+##### Adding Images
+
+![Add Images](images/add-image.png)
+
+It's recommended to add as many screen shots for your application. This is important for other users to view before installing it. To add an image, simply click on the gray area below "Icon" or "Screen Shot X". A file explorer window will be opened for you to select the image file to add.
+
+![Add Images](images/add-image-base64.png)
+
+Once selected, you will see the base64 (string) value of the image. The application stores the string value of an image due to Flow3 download restrictions in restricted environments. This will ensure the image is visible when working in an environment that has Flow3 enabled.
+
+##### Installation Guides
+
+It's important to also include installation and/or user guide(s) based on the application type. For Flow and Power Apps, it's recommended to make this part of the approval process to ensure users know how to import and configure the solution.
+
+![Add Images](images/add-files.png)
+
+To add attachments associated with the application, click on the `Attachments` tab and select the `Upload Icon` to add files.
 
 ## Copying SharePoint Lists
+
+For
 
 ## Flow Customizations
