@@ -84,7 +84,7 @@ To add attachments associated with the application, click on the `Attachments` t
 
 For solutions that use a SharePoint list as a data source of the application, you can copy the list(s) as a template for others to consume. This will allow others to easily create these lists in the appropriate site where they plan to install the solution.
 
-_Note - The user must have manage or full permissions to the destination site in order to create the list(s)._
+**_Note - The user must have manage or full permissions to the destination site in order to create the list(s)._**
 
 ### Add SharePoint List Template
 
@@ -120,7 +120,7 @@ Enter the web url of the site the application will be deployed to, then click on
 
 For Power Automate Flow packages, the application will have the ability to set the variables and repackage it. The flow will need to be architected in a way that it uses variables for easier reuse.
 
-_Note - It's recommended to clear out variables before exporting the package._
+**_Note - It's recommended to clear out variables before exporting the package._**
 
 ### Customize Package
 
@@ -128,7 +128,7 @@ _Note - It's recommended to clear out variables before exporting the package._
 
 The developer(s) of the flow package will have the ability to select the variables to customize. Click on the `Customize Package` button to view the available variables for the flow.
 
-_Note - This is only visible for Power Automate solutions._
+**_Note - This is only visible for Power Automate solutions._**
 
 ### Select Variables
 
@@ -140,7 +140,9 @@ Not all variables require static values. Click on the dropdown and select the va
 
 ![Generate Package](images/generate-package.png)
 
-For users wanting to reuse the flow, click on the `Generate Package` button. _Note - The `Generate Package` button will only be visible if variables have been selected. Otherwise, the user can download the original flow package._
+For users wanting to reuse the flow, click on the `Generate Package` button.
+
+**_Note - The `Generate Package` button will only be visible if variables have been selected. Otherwise, the user can download the original flow package._**
 
 ### Generate Package Form
 
