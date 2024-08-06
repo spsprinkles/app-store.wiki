@@ -53,3 +53,9 @@ After copying the list(s), you will have the ability to reorder them. Simply cli
 For solutions utilizing multiple lists, it's recommended to test the configuration afterwards. This will validate the creation of all lists and fields are configured correctly. Simply click on `Test Configuration` to create the lists. After testing the configuration, a similar validation window will be displayed afterwards allowing you to access the list and settings for validation of the content types, fields and views.
 
 ![Test Configuration](images/test-configuration-validation.png)
+
+#### Logging
+
+![Test Logging](images/test-logging.png)
+
+When creating the list configuration, the logging will be made available to allow the user to monitor what's going on in the background. Based on the list(s) being copied, this may take some time. This will allow the user to know the application didn't fail during this process.
