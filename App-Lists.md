@@ -58,4 +58,4 @@ For solutions utilizing multiple lists, it's recommended to test the configurati
 
 ![Test Logging](images/test-logging.png)
 
-When creating the list configuration, the logging will be made available to allow the user to monitor what's going on in the background. Based on the list(s) being copied, this may take some time. This will allow the user to know the application didn't fail during this process.
+When creating the list configuration, the logging will be made available to monitor what's going on in the background. Based on the list(s) being copied, this may take some time. This will allow the user to know the application didn't fail during this process.
