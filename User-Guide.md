@@ -18,7 +18,7 @@ Admins/Managers will be shown a `Settings` menu to help access the backend lists
 
 Users will be able to submit their application to be showcased by the application. Additionally, non-technical users will have the ability to submit a request for an application to be built.
 
-## [New Request](App Requests)
+## [New Request](App-Requests)
 
 The solution center will take requests for ideas for new applications to be created. It's a great way for non-technical users to share their ideas.
 
@@ -30,10 +30,10 @@ This section will go over adding a solution to the catalog.
 
 For applications that use SharePoint lists to store data, this section will go over how to add the lists as templates for their application.
 
-## [Create SharePoint Application List(s)](Create Lists)
+## [Create SharePoint Application List(s)](Create-Lists)
 
 This section will show you how to create the lists for a solution in a specified site.
 
-## [Flow Customizations](App Flows)
+## [Flow Customizations](App-Flows)
 
 This section will go over the ability to options for customizing the variables for a Power Automate flow.
