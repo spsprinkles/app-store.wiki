@@ -37,3 +37,11 @@ This section will show you how to create the lists for a solution in a specified
 ## [Flow Customizations](App-Flows)
 
 This section will go over the ability to options for customizing the variables for a Power Automate flow.
+
+## Exporting/Importing Power Apps
+
+For exporting/importing Power Apps, please refer to the [Microsoft Documentation](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/export-import-app) for details on this.
+
+## Exporting/Importing Power Automate Flows
+
+For exporting/importing Power Automate Flows, please refer to the [Export](https://learn.microsoft.com/en-us/power-automate/export-flow-solution)/[Import](https://learn.microsoft.com/en-us/power-automate/import-flow-solution) Documentation for details on this.
